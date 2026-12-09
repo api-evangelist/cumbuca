@@ -72,6 +72,11 @@ Cumbuca is a Banco Central do Brasil-licensed Payment Institution that provides 
 
 Everything profiled for Cumbuca is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cumbuca/](https://apis.io/providers/cumbuca/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [Cumbuca API](https://apis.io/apis/cumbuca/cumbuca-api-2/) — Cumbuca provides regulated payment institution APIs for Pix and Open Finance in Brazil, documented on their developer portal.
+- [Cumbuca API](https://apis.io/apis/cumbuca/cumbuca-api/) — Cumbuca API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-09); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -81,6 +86,29 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [cumbuca-openfinance](https://apis.io/servers/cumbuca/cumbuca-openfinance/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetCardbinsCardbinsResponse](https://apis.io/schemas/cumbuca/cumbuca-get-cardbins-cardbins-response/)
+- [PostCardAddRequest](https://apis.io/schemas/cumbuca/cumbuca-post-card-add-request/)
+- [PostCardsBinrangeinfoResponse](https://apis.io/schemas/cumbuca/cumbuca-post-cards-binrangeinfo-response/)
+- [PostOrdersRequest](https://apis.io/schemas/cumbuca/cumbuca-post-orders-request/)
+- [PostRefundsResponse](https://apis.io/schemas/cumbuca/cumbuca-post-refunds-response/)
+- [PostV1OffersListRequest](https://apis.io/schemas/cumbuca/cumbuca-post-v1-offers-list-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cumbuca Context](https://apis.io/jsonld/cumbuca/cumbuca-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cumbuca API Rules](https://apis.io/rules/cumbuca/cumbuca-rules/)
 
 #### Security (3)
 
@@ -107,23 +135,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://www.cumbuca.com/en/newsroom/)
 - [Security](https://cumbuca.com/.well-known/security.txt)
 - [Compliance](https://cumbuca.com/politica-de-seguranca-cibernetica/)
+- [Terms of service](https://www.cumbuca.com/en/terms)
 - [Privacy policy](https://cumbuca.com/privacy/)
 - [Status](https://via.cumbuca.com/)
 
 ## API Evangelist rating
 
-**Kin Score 27.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 27.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 58.3 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 18.4 |
+| Access clarity | 19.1 |
 
-**Agent readiness 27.3** — agent-aware
+**Agent readiness 27.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -148,6 +177,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 49.6** — Banking & Open Finance
 
